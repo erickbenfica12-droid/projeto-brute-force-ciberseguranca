@@ -28,33 +28,6 @@ O objetivo é estudar o funcionamento dos ataques de força bruta, compreender o
 ## Conceitos estudados
 
 - Brute Force
-- Password Spraying
-- Enumeração de usuários
-- FTP
-- SMB
-- HTTP
-- Segurança de senhas
-- Mitigação de ataques
-
-## Desenvolvimento do projeto
-
-Esta seção será atualizada durante o desenvolvimento, com a descrição do ambiente de laboratório, os estudos realizados, as observações e as evidências obtidas em ambiente controlado e autorizado.
-
-## Medidas de prevenção
-
-Algumas medidas importantes para reduzir os riscos de ataques contra autenticação:
-
-- Utilizar senhas fortes e exclusivas.
-- Ativar autenticação multifator (MFA).
-- Implementar limites de tentativas de autenticação.
-- Monitorar tentativas suspeitas de acesso.
-- Desabilitar contas e serviços desnecessários.
-- Manter sistemas e aplicações atualizados.
-
-## Aprendizados
-
-Esta seção será preenchida ao longo do projeto, registrando os conhecimentos adquiridos e as dificuldades encontradas durante os estudos.
-
 ### 1. Ataque de força bruta (Brute Force)
 
 O ataque de força bruta é uma técnica utilizada para tentar descobrir credenciais de acesso por meio de diversas tentativas de combinações de senhas.
@@ -83,6 +56,52 @@ Esse tipo de ataque pode explorar contas que utilizam senhas fracas ou previsív
 - Monitorar atividades suspeitas.
 
 **Aprendizado:** Compreendi que ataques de força bruta exploram tentativas repetidas de autenticação e que medidas de proteção são fundamentais para reduzir esse risco.
+
+- Password Spraying
+### 2. Password Spraying
+
+Password Spraying é uma técnica de tentativa de autenticação em que uma mesma senha, ou um pequeno conjunto de senhas, é testado em diferentes contas de usuários.
+
+Diferentemente do Brute Force tradicional, que concentra várias tentativas em uma única conta, o Password Spraying distribui as tentativas entre várias contas.
+
+**Principais riscos:**
+
+- Comprometimento de contas com senhas fracas.
+- Acesso não autorizado.
+- Exposição de informações confidenciais.
+
+**Medidas de prevenção:**
+
+- Utilizar senhas fortes e exclusivas.
+- Ativar autenticação multifator (MFA).
+- Monitorar tentativas de login em diferentes contas.
+- Implementar mecanismos de detecção de atividades suspeitas.
+
+- Enumeração de usuários
+- FTP
+- SMB
+- HTTP
+- Segurança de senhas
+- Mitigação de ataques
+
+## Desenvolvimento do projeto
+
+Esta seção será atualizada durante o desenvolvimento, com a descrição do ambiente de laboratório, os estudos realizados, as observações e as evidências obtidas em ambiente controlado e autorizado.
+
+## Medidas de prevenção
+
+Algumas medidas importantes para reduzir os riscos de ataques contra autenticação:
+
+- Utilizar senhas fortes e exclusivas.
+- Ativar autenticação multifator (MFA).
+- Implementar limites de tentativas de autenticação.
+- Monitorar tentativas suspeitas de acesso.
+- Desabilitar contas e serviços desnecessários.
+- Manter sistemas e aplicações atualizados.
+
+## Aprendizados
+
+Esta seção será preenchida ao longo do projeto, registrando os conhecimentos adquiridos e as dificuldades encontradas durante os estudos.
 
 ## Referências
 
