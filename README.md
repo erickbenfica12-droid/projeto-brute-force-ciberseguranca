@@ -27,7 +27,6 @@ O objetivo é estudar o funcionamento dos ataques de força bruta, compreender o
 
 ## Conceitos estudados
 
-- Brute Force
 ### 1. Ataque de força bruta (Brute Force)
 
 O ataque de força bruta é uma técnica utilizada para tentar descobrir credenciais de acesso por meio de diversas tentativas de combinações de senhas.
@@ -49,7 +48,7 @@ Esse tipo de ataque pode explorar contas que utilizam senhas fracas ou previsív
 - Sobrecarga de serviços.
 
 **Medidas de prevenção:**
-
+z
 - Utilizar senhas fortes e exclusivas.
 - Ativar autenticação multifator (MFA).
 - Limitar tentativas de autenticação.
@@ -57,7 +56,6 @@ Esse tipo de ataque pode explorar contas que utilizam senhas fracas ou previsív
 
 **Aprendizado:** Compreendi que ataques de força bruta exploram tentativas repetidas de autenticação e que medidas de proteção são fundamentais para reduzir esse risco.
 
-- Password Spraying
 ### 2. Password Spraying
 
 Password Spraying é uma técnica de tentativa de autenticação em que uma mesma senha, ou um pequeno conjunto de senhas, é testado em diferentes contas de usuários.
@@ -77,7 +75,21 @@ Diferentemente do Brute Force tradicional, que concentra várias tentativas em u
 - Monitorar tentativas de login em diferentes contas.
 - Implementar mecanismos de detecção de atividades suspeitas.
 
-- Enumeração de usuários
+### 3. Enumeração
+
+A enumeração é um processo de coleta de informações detalhadas sobre sistemas e redes. Ela permite identificar usuários, grupos, serviços, aplicações e recursos disponíveis.
+
+**Exemplos de informações enumeradas:**
+
+- Usuários e grupos.
+- Serviços disponíveis.
+- Aplicações instaladas.
+- Compartilhamentos de rede.
+- Informações sobre o sistema operacional.
+
+**Importância na segurança da informação:**
+
+A enumeração permite identificar informações que podem representar riscos à segurança de uma organização, auxiliando profissionais a reconhecer exposições e melhorar a proteção dos sistemas.
 - FTP
 - SMB
 - HTTP
