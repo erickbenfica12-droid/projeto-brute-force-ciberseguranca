@@ -55,6 +55,35 @@ Algumas medidas importantes para reduzir os riscos de ataques contra autenticaç
 
 Esta seção será preenchida ao longo do projeto, registrando os conhecimentos adquiridos e as dificuldades encontradas durante os estudos.
 
+### 1. Ataque de força bruta (Brute Force)
+
+O ataque de força bruta é uma técnica utilizada para tentar descobrir credenciais de acesso por meio de diversas tentativas de combinações de senhas.
+
+Esse tipo de ataque pode explorar contas que utilizam senhas fracas ou previsíveis.
+
+**Como funciona:**
+
+- O sistema possui uma etapa de autenticação.
+- São realizadas diversas tentativas de combinações.
+- O sistema verifica as credenciais apresentadas.
+- As tentativas podem falhar ou identificar uma credencial válida.
+
+**Principais riscos:**
+
+- Acesso não autorizado.
+- Comprometimento de informações.
+- Bloqueio de contas.
+- Sobrecarga de serviços.
+
+**Medidas de prevenção:**
+
+- Utilizar senhas fortes e exclusivas.
+- Ativar autenticação multifator (MFA).
+- Limitar tentativas de autenticação.
+- Monitorar atividades suspeitas.
+
+**Aprendizado:** Compreendi que ataques de força bruta exploram tentativas repetidas de autenticação e que medidas de proteção são fundamentais para reduzir esse risco.
+
 ## Referências
 
 - [Kali Linux](https://www.kali.org/)
