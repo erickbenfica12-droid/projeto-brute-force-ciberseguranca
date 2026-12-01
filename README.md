@@ -90,11 +90,82 @@ A enumeração é um processo de coleta de informações detalhadas sobre sistem
 **Importância na segurança da informação:**
 
 A enumeração permite identificar informações que podem representar riscos à segurança de uma organização, auxiliando profissionais a reconhecer exposições e melhorar a proteção dos sistemas.
-- FTP
-- SMB
-- HTTP
-- Segurança de senhas
-- Mitigação de ataques
+
+### 4. Protocolos de Rede
+
+Os protocolos de rede estabelecem regras para a comunicação e transferência de informações entre dispositivos.
+
+#### FTP (File Transfer Protocol)
+
+Protocolo utilizado para transferir arquivos entre um cliente e um servidor.
+
+- Porta padrão: 21 (controle).
+- Finalidade: transferência de arquivos.
+- Segurança: o FTP tradicional não oferece criptografia dos dados e credenciais.
+
+#### SMB (Server Message Block)
+
+Protocolo utilizado para compartilhamento de arquivos, pastas e impressoras em uma rede.
+
+- Porta padrão: 445.
+- Finalidade: compartilhamento de recursos.
+- Segurança: configurações inadequadas podem permitir acessos não autorizados.
+
+#### HTTP (Hypertext Transfer Protocol)
+
+Protocolo utilizado na comunicação entre navegadores e servidores web.
+
+- Porta padrão: 80.
+- Finalidade: transferência de conteúdo e comunicação web.
+- Segurança: o HTTP não criptografa a comunicação. O HTTPS utiliza criptografia.
+
+#### Comparação
+
+| Protocolo | Finalidade | Porta padrão |
+|---|---|---|
+| FTP | Transferência de arquivos | 21 |
+| SMB | Compartilhamento de recursos | 445 |
+| HTTP | Comunicação web | 80 |
+
+### 5. Ferramentas e Ambientes de Segurança
+
+#### Kali Linux
+Distribuição Linux especializada em segurança da informação, utilizada em auditorias, testes de segurança e análise de vulnerabilidades.
+
+#### Metasploitable 2
+Máquina virtual propositalmente vulnerável, desenvolvida para permitir estudos práticos de segurança em um ambiente controlado.
+
+#### DVWA
+Aplicação web vulnerável utilizada para estudar falhas de segurança em aplicações e compreender técnicas de proteção.
+
+#### Medusa
+Ferramenta de auditoria de autenticação utilizada para avaliar a segurança de serviços que exigem usuário e senha.
+
+
+### 6. Segurança de Senhas
+
+A segurança de senhas é um conjunto de práticas utilizadas para proteger contas e informações contra acessos não autorizados.
+
+**Boas práticas:**
+
+- Utilizar senhas fortes e difíceis de adivinhar.
+- Evitar reutilizar a mesma senha em diferentes serviços.
+- Não compartilhar credenciais de acesso.
+- Utilizar gerenciadores de senhas confiáveis.
+- Ativar a autenticação multifator (MFA).
+
+### 7. Mitigação de Ataques
+
+A mitigação de ataques consiste na aplicação de medidas para reduzir riscos, prevenir invasões e limitar os impactos de ameaças à segurança da informação.
+
+**Principais medidas:**
+
+- Implementar autenticação multifator.
+- Limitar tentativas de autenticação.
+- Monitorar atividades suspeitas.
+- Manter sistemas e aplicações atualizados.
+- Aplicar políticas de senhas seguras.
+- Desativar contas e serviços desnecessários.
 
 ## Desenvolvimento do projeto
 
